@@ -1,0 +1,11 @@
+{
+  "game_exe": "C:\\Path\\To\\Endless.exe",
+  "trainer_script": "ns-3.01.py",
+  "python_cmd": "py",
+  "python_args": ["-3.11"],
+  "trainer_new_console": false,
+  "trainer_extra_args": [],
+  "trainer_env": {
+    "NSBOT_WIN_PRIORITY": "high"
+  }
+}

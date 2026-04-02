@@ -1,0 +1,117 @@
+{
+  "BOSS_AGGRO_TOGGLE": true,
+  "SIT_TIMER_SECONDS": 70,
+  "LAST_MOVED_TIMER_SECONDS": 35,
+  "MOB_ID_FILTERS": [
+    15,
+    84,
+    188,
+    285,
+    286,
+    292,
+    301,
+    302,
+    305,
+    319,
+    321,
+    324,
+    325,
+    412,
+    413,
+    417,
+    421,
+    422,
+    502,
+    511,
+    512,
+    513,
+    514,
+    538,
+    543,
+    672,
+    754
+  ],
+  "RESOURCE_MAP_IDS": [],
+  "PRIORITY_TARGETS": [
+    15,
+    84,
+    188
+  ],
+  "HOME_POS": [
+    3,
+    12
+  ],
+  "FLANK_RANGE": 1,
+  "WEAPON_MODE": "melee",
+  "COMBAT_STICKY_TARGET": true,
+  "COMBAT_DASH_ENABLED": false,
+  "COMBAT_DASH_MIN_TILES": 10,
+  "COMBAT_DASH_COOLDOWN_S": 2.5,
+  "COMBAT_DASH_KEY": "f2",
+  "COMBAT_STUCK_SECONDS": 1.2,
+  "COMBAT_STUCK_AGGRESSIVE_SECONDS": 2.5,
+  "RUN_HOME_AFTER_KILL": true,
+  "CLICKING_ENABLED": true,
+  "FAST_CLICK": false,
+  "FAST_CLICK_BURST_COUNT": 3,
+  "FAST_CLICK_GAP_S": 0.12,
+  "HEAL_X_ENABLED": false,
+  "IGNORE_PROTECTION": false,
+  "F5_TAP_COUNT": 24,
+  "WANDER_TIMEOUT_S": 15.0,
+  "HOME_AFTER_KILLS_N": 1,
+  "AVOID_OTHER_PLAYERS": false,
+  "HP_HOME_ENABLED": false,
+  "HP_HOME_LOW_PCT": 30.0,
+  "HP_HOME_HIGH_PCT": 60.0,
+  "AUTO_LOAD_MAP_BY_ID": false,
+  "START_MAP_ID": null,
+  "RESURRECT_POINTS": [
+    [
+      1972,
+      71
+    ],
+    [
+      1928,
+      -1308
+    ],
+    [
+      1928,
+      -1308
+    ],
+    [
+      1928,
+      -1308
+    ]
+  ],
+  "PLAYER_CLICK_POINT": [
+    1068,
+    -645
+  ],
+  "DARK_MODE": true,
+  "HOTKEY_BINDINGS": {
+    "mine": "f1",
+    "chop": "f2",
+    "buff": "f5",
+    "heal_x_skill": "f6",
+    "sit_cancel": "f7",
+    "weapon": "f8",
+    "stand": "f11"
+  },
+  "HARVEST_PROFILES": {},
+  "COMBAT_STRATEGY": "default",
+  "NPC_PERIODIC_RELOAD_ENABLE": true,
+  "NPC_PERIODIC_RELOAD_S": 60.0,
+  "NPC_RELOAD_MIN_GAP_S": 30.0,
+  "XP_PANIC_ENABLE": true,
+  "XP_PANIC_NO_PROGRESS_S": 30.0,
+  "MULTI_TARGET_QUEUE_ENABLE": false,
+  "MULTI_TARGET_VIEWPORT_TILES": 15,
+  "UI_MAP_REFRESH_S": 0.02,
+  "UI_UPDATE_INTERVAL_MS": 20,
+  "MAP_DATA_POLL_SLEEP_S": 0.02,
+  "MAP_UI_HEAVY_NPC_THRESHOLD": 10,
+  "MAP_UI_REDRAW_INTERVAL_HEAVY_S": 0.06,
+  "MAP_UI_NPC_LOD_DETAIL_CHEB_EXTRA": 3,
+  "UI_OTHER_PLAYERS_REFRESH_S": 0.2
+}

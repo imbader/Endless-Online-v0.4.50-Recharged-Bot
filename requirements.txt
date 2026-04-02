@@ -1,0 +1,18 @@
+# NSBOT 4.1 — install with: py -3.11 -m pip install -r requirements.txt
+# Primary platform: Windows (64-bit). Python 3.10 or 3.11 recommended.
+#
+# Frida: stay on 16.x — Frida 17+ is not supported for this codebase.
+frida==16.1.4
+
+# GUI splash banner (JPEG) and image tooling
+Pillow>=10.0.0
+
+pymem>=0.9.0
+pydirectinput>=1.0.4
+pyautogui>=0.9.54
+bresenham>=0.2.1
+pynput>=1.7.6
+ttkthemes>=3.2.2
+
+# Windows: process memory, window/input helpers (skipped on macOS/Linux by pip)
+pywin32>=306; sys_platform == "win32"

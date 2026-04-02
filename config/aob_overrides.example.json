@@ -1,0 +1,36 @@
+{
+  "patterns": {
+    "npc": [],
+    "walk": [],
+    "directional": [],
+    "speech": [],
+    "exp": [],
+    "hp": [],
+    "mana": [],
+    "other_players": [],
+    "map_id": [],
+    "kill_counter": [],
+    "npc_add1": [],
+    "npc_add2": []
+  },
+  "meta": {
+    "player_exp_field_offset": 40,
+    "walk_hook_rva_delta": 5,
+    "exp_hook_rva_delta": 5,
+    "kill_counter_hook_rva_delta": 7,
+    "exp_hook_base_reg": "ebx",
+    "exp_hook_value_reg": "edx",
+    "hp_hook_value_reg": "esi",
+    "mana_hook_value_reg": "esi",
+    "mob_probe_pairs": [
+      [152, 160],
+      [144, 160],
+      [136, 160]
+    ]
+  },
+  "_readme": {
+    "copy_to": "config/aob_overrides.json",
+    "patterns_note": "Each key accepts a string or array of AOB strings (space-separated hex, ?? wildcards). Bot tries entries in order, then built-in defaults from ns-3.01.py.",
+    "v050_workflow": "1) Run: python ns-3.01.py --aob-export  2) Locate hook sites on v0.50 Endless.exe without Cheat Engine: open the file in Ghidra (free) or x32dbg, search for instruction shapes matching each hook (e.g. NPC mov word [reg+0xA0], EXP field write, HP mov with same semantics as old build), or Frida Memory.scan from a small script. Compare to v0.49 disassembly if you keep both binaries. 3) Paste new space-separated hex patterns under patterns.* (first = tried first). 4) If EXP/HP semantics changed, adjust meta (offsets/regs)."
+  }
+}

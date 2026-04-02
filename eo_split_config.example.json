@@ -1,0 +1,11 @@
+{
+  "canonical_game_root": "C:\\Games\\EndlessOnline\\Install",
+  "instances_parent": "C:\\Games\\EO_SplitTunnel",
+  "exe_relative": "Endless Online.exe",
+  "slots": [
+    { "id": 1, "folder_name": "Client1" },
+    { "id": 2, "folder_name": "Client2" }
+  ],
+  "sync_exclude_dirs": [".git", ".venv", "__pycache__"],
+  "sync_extra_robocopy_args": []
+}
